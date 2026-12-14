@@ -1,0 +1,23 @@
+/* Phones (760px and below): compact header with listing pills, bottom dock with the Airbnb links. Last on purpose: it overrides the arrows above. */
+.mhead,.dock{display:none}
+@media(max-width:760px){
+header{position:relative;z-index:8}
+header .topline,header .hero{display:none}header.band{padding-top:12px;padding-bottom:12px}
+.tabbar .menuwrap{display:none}.tabs{flex:1}
+.mhead{display:block}
+.mtop{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mtitle{font-size:15px;font-weight:700;line-height:1.3}
+.msync{font-size:11px;opacity:.75;line-height:1.3}
+.lrow{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+.lbub{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 4px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.5);color:var(--bandink);font-size:16px}
+.lbub[aria-selected=true]{background:var(--bandink);color:#0b5d78;border-color:var(--bandink)}
+.lav{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#7cc7de,#0a3a4b);border:1.5px solid rgba(255,255,255,.85);font-size:12px;font-weight:800;color:#fff;background-size:cover;background-position:center}
+.dock:not(.show){transform:translate(-50%,calc(100% + 24px));opacity:0;pointer-events:none}
+.dock{display:flex;position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;gap:0;padding:3px;border-radius:999px;background:color-mix(in srgb,var(--bg) 92%,transparent);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .25s ease,opacity .25s}
+.dock.hide{transform:translate(-50%,calc(100% + 24px));opacity:0}
+.dock a{display:flex;align-items:center;gap:5px;min-height:34px;padding:0 10px;border-radius:999px;color:var(--sea);text-decoration:none;font-size:13px;white-space:nowrap}
+.dock a:active,.dock a:focus-visible{background:var(--chip)}
+.swa{top:75%;bottom:auto;transform:translateY(-50%);min-height:176px;width:24px;border:0!important;background:color-mix(in srgb,var(--chip) 76%,transparent)!important;opacity:1!important;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);box-shadow:0 1px 6px rgba(0,0,0,.12)!important}
+body{padding-bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){.dock{transition:none}}

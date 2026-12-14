@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do anfitrião – FILL: anúncio</title>
+<meta name="claude:search" content="FILL: listing name. A host dashboard for an Airbnb listing: scheduled guest messages, quick replies and listing texts in Brazilian Portuguese, in tabs with a sidebar grouped by event. Each message has a copy button that pastes it into Airbnb's editor with automatic details as live chips, each listing text shows the exact path where it goes in Airbnb, and header links open the listing, quick replies and the listing editor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<!-- build:styles -->
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="dock" id="dock" aria-label="Links do Airbnb"></nav>
+<header class="band"><div class="wrap">
+<div class="mhead"><div class="mtop"><span class="mtitle">Painel do Anfitrião</span><span class="msync" id="msync"></span></div>
+<div class="lrow" role="tablist" aria-label="Anúncios"><button class="lbub" role="tab" aria-selected="true" data-lbub="1"><span class="lav" id="mav" aria-hidden="true"></span><span id="mname"></span></button></div></div>
+<div class="topline"><div class="links" id="links"></div></div>
+<div class="hero">
+<div class="avatar" id="avatar" role="img" aria-label="Foto principal do anúncio"></div>
+<div class="hero-main">
+<div class="titlerow"><h1 id="title"></h1><span id="syncInfo" class="syncinfo"></span></div>
+<p class="sub" id="sub"></p>
+</div>
+</div>
+</div></header>
+<div class="tabbar"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Seções">
+<button role="tab" data-tab="mensagens">Mensagens programadas</button>
+<button role="tab" data-tab="respostas">Respostas rápidas</button>
+<button role="tab" data-tab="anuncio">Textos do anúncio</button>
+</nav><div class="menuwrap" id="menuwrap"><button class="burger" id="burger" aria-label="Links do Airbnb" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="menu" id="menu" role="menu" hidden></div></div></div></div>
+<main class="band"><div class="wrap layout">
+<aside id="side" aria-label="Itens"></aside>
+<section id="content"></section>
+</div></main>
+<div class="band"><div class="wrap"><p class="note fine">O botão de copiar imita o formato interno do editor do Airbnb, que não é documentado. Se o Airbnb mudar o editor, os detalhes podem parar de colar como etiquetas. Cole pelo navegador (celular ou computador), não pelo app do Airbnb.</p></div></div>
+<textarea id="sink" aria-hidden="true" tabindex="-1">.</textarea>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- build:scripts -->
+</body>
+</html>

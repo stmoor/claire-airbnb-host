@@ -1,0 +1,8 @@
+/* Headings, how-to steps, card grid. */
+h2{font-size:22px;line-height:1.2;margin:0}
+ol.how{margin:0;padding-left:1.3em;max-width:62ch}
+ol.how li{margin:4px 0}
+header p{margin:0 0 12px;max-width:62ch;opacity:.92}
+.cards{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-start;justify-content:space-between}

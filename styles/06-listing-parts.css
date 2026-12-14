@@ -1,0 +1,28 @@
+/* Copy icon box, crumbs, child buttons, "Onde" path steps, message links, checks, mobile layout. */
+.skelnote{margin-top:6px;font-size:13px;color:var(--mute)}
+.fine{margin-top:28px}
+.intro{margin:0 0 14px}
+.codebox{position:relative}.codebox .prev{padding-right:52px}
+button.icon{position:absolute;top:8px;right:8px;min-height:40px;width:40px;padding:0;display:grid;place-items:center;background:var(--card);color:var(--sea);border-color:var(--line);z-index:1}
+button.icon.done{background:var(--sea);color:#fff;border-color:var(--sea)}
+ul.list{margin:0;padding-left:1.2em}ul.list li{margin:2px 0}
+.grp button.child{padding-left:28px;font-weight:400}
+.crumb{color:var(--mute);font-size:14px;margin-bottom:2px}
+ul.kids{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.path{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:4px}
+.path li{counter-increment:p;display:flex;gap:10px;align-items:baseline}
+.path li::before{content:counter(p);flex:none;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--hlb);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--hlk)}
+.path li.last{font-weight:400}
+.path .st{min-width:0;overflow-wrap:anywhere}.path .here{display:inline-block;font-weight:400;font-size:13px;color:var(--hlk);white-space:nowrap}
+.msgs .plain{display:inline-flex;align-items:center;min-height:32px}
+.msgs{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.msgs a{display:inline-flex;gap:10px;align-items:center;color:var(--sea);font-weight:400;text-decoration:none;min-height:32px}
+.msgs .nm{text-decoration:underline;text-underline-offset:3px}
+.checks{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px}
+.checks .ok{color:var(--sea)}.checks .bad{color:var(--coral)}.checks .info{color:var(--mute)}
+.num{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--sea);display:grid;place-items:center;font-size:12px;font-weight:700;text-decoration:none}
+.count{margin-top:8px;font-size:14px;color:var(--mute)}.count.over{color:var(--coral);font-weight:700}
+.en{background:var(--bg);border-color:var(--line)}
+@media(max-width:760px){.layout{grid-template-columns:1fr;gap:16px}#side{position:static;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}.grp{flex:none}.grp h3{display:none}.grp{display:flex;gap:6px}.grp button{width:auto;white-space:nowrap;margin:0;border-color:var(--line)}}
+header{background:var(--band);color:var(--bandink)}
+h1{font-size:clamp(24px,3.4vw,32px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:800}

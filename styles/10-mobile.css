@@ -1,0 +1,20 @@
+/* Phones and narrow windows. Desktop is unchanged. Last in the cascade on purpose. */
+/* 1000px and below: short form rows keep label and value on one line */
+@media(max-width:1000px){.form>li:not(:has(.codebox,.prev,.path,ul,ol,.tag,textarea)){grid-template-columns:8.5em minmax(0,1fr);gap:10px}}
+/* 600px and below: compact header (links only in the ☰ menu, always shown), 3-column tabs, tighter cards */
+@media(max-width:600px){
+.band{padding:16px}header.band{padding-bottom:12px}
+.topline{margin:0 0 10px}.links{display:none}
+.hero{gap:12px;align-items:center}.avatar{width:48px;height:48px;font-size:16px;border-width:2px}
+h1{font-size:22px;margin:0}.titlerow{margin:0 0 4px}.sub{font-size:13px;line-height:1.4}
+.tabbar{padding:8px 16px}.tabbar>.wrap{gap:6px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.tabs button{min-height:44px;padding:4px 6px;font-size:13px;line-height:1.2;text-wrap:balance}
+.menuwrap{visibility:visible;opacity:1;margin-left:0}.burger{min-height:40px;width:40px}
+#side{scrollbar-width:none;margin:0 -16px;padding:0 16px 4px}#side::-webkit-scrollbar{display:none}
+.grp button{min-height:40px;padding:6px 12px;font-size:15px}
+.card{padding:14px;border-radius:12px}
+.form{gap:8px}.form>li{padding:10px 12px}
+.prev{padding:12px;max-height:55vh}
+.sec{margin-top:12px}.sec.sep{margin-top:16px;padding-top:14px}
+}

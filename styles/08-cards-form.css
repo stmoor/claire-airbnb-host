@@ -1,0 +1,20 @@
+/* Card, buttons, form rows, tags, preview, chips, warning. */
+.meta{color:var(--mute);font-size:14px;margin-top:4px}
+.meta b{color:var(--ink);font-weight:600}
+button{font:inherit;font-weight:400;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+button.copy{background:var(--coral);border-color:var(--coral);color:#fff;white-space:nowrap}
+button.copy.done{background:var(--sea);border-color:var(--sea)}
+.sec{font-size:16px;margin:16px 0 0;color:var(--sea);font-weight:800}
+.sec.sep{margin-top:22px;padding-top:18px;border-top:2px dashed var(--line)}
+.form{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+.form>li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.form .k{font-weight:700;color:var(--mute);padding-top:2px}
+.form>li.hi{background:var(--hl);border-color:var(--hlb)}
+.form>li.hi .k{color:var(--hlk)}
+.big{font-size:17px;line-height:1.4}
+.none{color:var(--mute)}
+.tag{display:inline-block;margin:2px 6px 2px 0;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--hlb);color:var(--ink);text-decoration:none}
+a.tag{cursor:pointer}a.tag:hover{border-color:var(--sea);color:var(--sea)}a.tag:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:1000px){.form>li{grid-template-columns:1fr;gap:6px}}
+.prev{margin-top:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;max-height:340px;overflow-y:auto}

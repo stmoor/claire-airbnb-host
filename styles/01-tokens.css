@@ -1,0 +1,7 @@
+/* Colors and theme (light and dark). */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1a20);--ink:light-dark(#10232b,#e6eef1);--mute:light-dark(#566a72,#9db0b7);
+--card:light-dark(#f3f7f8,#15252d);--line:light-dark(#d9e3e6,#25404a);
+--sea:light-dark(#0b5d78,#7cc7de);--band:light-dark(#0b5d78,#0a3a4b);--bandink:#f2fbfe;
+--coral:light-dark(#e2553f,#ff7a63);--hl:light-dark(#fff1d6,#3a2c10);--hlb:light-dark(#f0c36a,#7a5a1c);--hlk:light-dark(#7a4b00,#ffd27a);--chip:light-dark(#dcecf2,#1f3d49);--warn:light-dark(#fdeccc,#4a3a14);--warnink:light-dark(#6b4a00,#ffd98a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}

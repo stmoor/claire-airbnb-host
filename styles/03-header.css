@@ -1,0 +1,11 @@
+/* Dashboard header: avatar, title, Airbnb link buttons. */
+.hero{display:flex;gap:18px;align-items:center}
+.avatar{flex:none;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#7cc7de,#0a3a4b);border:3px solid rgba(255,255,255,.85);display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;background-size:cover;background-position:center}
+.hero-main{min-width:0}
+.sub{margin:0;opacity:.9;font-size:15px}
+.topline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.lk{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 10px;border-radius:8px;border:1px solid rgba(255,255,255,.4);color:var(--bandink);text-decoration:none;font-size:14px}
+.lk:hover{background:rgba(255,255,255,.12)}
+.lk:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:600px){.hero{align-items:flex-start}.avatar{width:56px;height:56px;font-size:18px}}

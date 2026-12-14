@@ -1,0 +1,27 @@
+/* Phones (760px and below): accordion list instead of the sidebar, sub-tabs for child items, swipe edge arrows. */
+@media(max-width:760px){
+#side{display:none}
+.acc h3.ag{margin:14px 0 6px;font-size:13px;font-weight:700;color:var(--mute)}
+.acc h3.ag:first-child{margin-top:0}
+.ai{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 8px}
+.ah{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:0 14px;border:0;border-radius:12px;background:transparent;text-align:left;font-size:16px}
+.ah svg{flex:none;transition:transform .2s;color:var(--sea)}
+.ai.open{border-color:var(--sea)}
+.ai.open>.ah{position:sticky;top:var(--tbh,60px);z-index:3;background:var(--chip);color:var(--sea);border-radius:12px 12px 0 0;border-bottom:1px solid var(--line)}
+.ai.open>.ah svg{transform:rotate(180deg)}
+.acc.has-open .ai:not(.open),.acc.has-open h3.ag{display:none}
+.ab{padding:10px}
+.ab .card{border:0;padding:4px 2px;background:transparent}
+.subtabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -10px 10px;padding:0 10px 2px}.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{flex:none;white-space:nowrap;min-height:40px;padding:0 12px;font-size:15px}
+.subtabs button[aria-current=true]{background:var(--chip);color:var(--sea);border-color:var(--sea)}
+.fold{display:block;width:100%;margin-top:10px;color:var(--sea);background:var(--bg)}
+.acchint{color:var(--mute);font-size:13px;margin:0 0 10px}
+}
+@media (prefers-reduced-motion:reduce){.ah svg{transition:none}}
+.swa{display:none}
+@media(max-width:760px){.swa{display:grid;place-items:center;position:fixed;top:55%;z-index:6;width:22px;min-height:48px;padding:0;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--sea);opacity:.85;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.swa.l{left:0;border-left:0;border-radius:0 10px 10px 0}.swa.l svg{transform:rotate(90deg)}
+.swa.r{right:0;border-right:0;border-radius:10px 0 0 10px}.swa.r svg{transform:rotate(-90deg)}
+.swa[hidden]{display:none}}
+@media(max-width:760px){header{position:relative;z-index:8}}
