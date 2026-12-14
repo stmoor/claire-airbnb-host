@@ -1,6 +1,6 @@
 # Clairy's host app (Painel do anfitrião)
 
-The code of the host dashboard that the **clairy-airbnb-host** skill builds for an Airbnb host: scheduled messages, quick replies and listing texts, each with a copy button that pastes into Airbnb's editor with the automatic details (guest name, dates, Wi-Fi…) as real chips. The app's interface is in Brazilian Portuguese.
+The code of the host dashboard that the **claire-airbnb-host** skill builds for an Airbnb host: scheduled messages, quick replies and listing texts, each with a copy button that pastes into Airbnb's editor with the automatic details (guest name, dates, Wi-Fi…) as real chips. The app's interface is in Brazilian Portuguese.
 
 This repo holds only code and example config. Each host's own texts live in their messages doc and are filled into a copy of this project when the app is built; they are never committed here.
 
